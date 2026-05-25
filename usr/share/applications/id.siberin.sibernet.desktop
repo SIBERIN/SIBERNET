@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=SIBERNET
+Name[id]=SIBERNET
+GenericName=SIBERIN Network Explorer
+GenericName[id]=Penjelajah Jaringan SIBERIN
+Comment=Comprehensive network analysis and monitoring suite — diagnose, scan, and explore your network
+Comment[id]=Suite analisis dan pemantauan jaringan lengkap — diagnostik, pemindaian, dan eksplorasi jaringan
+Icon=sibernet
+Exec=sibernet
+StartupWMClass=id.siberin.sibernet
+Categories=Network;System;Monitor;Security;
+Keywords=network;scan;wifi;connection;diagnostic;monitor;tools;traceroute;ping;dns;
+Keywords[id]=jaringan;pindai;wifi;koneksi;diagnostik;monitor;alat;traceroute;ping;dns;
+Terminal=false
+StartupNotify=true
